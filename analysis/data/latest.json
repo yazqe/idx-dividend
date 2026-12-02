@@ -1,6 +1,6 @@
 {
-  "generated_at": "01 December 2026 05:59 WIB",
-  "date": "01 December 2026",
+  "generated_at": "02 December 2026 14:21 WIB",
+  "date": "02 December 2026",
   "total": 80,
   "min_yield": 5.0,
   "summary": {
@@ -13,12 +13,12 @@
   "results": [
     {
       "ticker": "BBCA",
-      "price": 5950.0,
+      "price": 6075.0,
       "sector": "Finance",
-      "market_cap": 731113626533888,
-      "yield_pct": 6.07,
+      "market_cap": 746263653908480,
+      "yield_pct": 5.94,
       "dps": 361.0,
-      "payout_ratio": 73.8,
+      "payout_ratio": 74.7,
       "ex_div_date": "30 Nov 2026",
       "div_years": 23,
       "div_growth_pct": 18.4,
@@ -47,19 +47,19 @@
       ],
       "recommendation": "BUY_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 6.1% dengan payout ratio 74% yang sehat. Dividen tumbuh 18.4% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 5.9% dengan payout ratio 75% yang sehat. Dividen tumbuh 18.4% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:21 WIB"
     },
     {
       "ticker": "BMRI",
-      "price": 4130.0,
+      "price": 4080.0,
       "sector": "Finance",
-      "market_cap": 385466671038464,
-      "yield_pct": 13.15,
+      "market_cap": 379866671218688,
+      "yield_pct": 13.31,
       "dps": 542.96,
-      "payout_ratio": 76.9,
+      "payout_ratio": 79.0,
       "ex_div_date": "16 Sep 2026",
       "div_years": 24,
       "div_growth_pct": 16.5,
@@ -88,10 +88,10 @@
       ],
       "recommendation": "BUY_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 13.2% dengan payout ratio 77% yang sehat. Dividen tumbuh 16.5% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 13.3% dengan payout ratio 79% yang sehat. Dividen tumbuh 16.5% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:21 WIB"
     },
     {
       "ticker": "ANTM",
@@ -100,7 +100,7 @@
       "market_cap": 65603989667840,
       "yield_pct": 7.69,
       "dps": 209.99,
-      "payout_ratio": 56.5,
+      "payout_ratio": 55.7,
       "ex_div_date": "22 Jun 2026",
       "div_years": 18,
       "div_growth_pct": 38.4,
@@ -132,16 +132,16 @@
       "reasoning": "Yield 7.7% dengan payout ratio 56% yang sehat. Dividen tumbuh 38.4% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "NCKL",
-      "price": 735.0,
+      "price": 730.0,
       "sector": "Non-Energy Minerals",
       "market_cap": 46296081629184,
-      "yield_pct": 5.8,
+      "yield_pct": 5.84,
       "dps": 42.64,
-      "payout_ratio": 23.7,
+      "payout_ratio": 23.8,
       "ex_div_date": "09 Jul 2026",
       "div_years": 4,
       "div_growth_pct": 40.5,
@@ -169,14 +169,55 @@
       "reasoning": "Yield 5.8% dengan payout ratio 24% yang sehat. Dividen tumbuh 40.5% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
+    },
+    {
+      "ticker": "AMRT",
+      "price": 1075.0,
+      "sector": "Retail Trade",
+      "market_cap": 43968263880704,
+      "yield_pct": 5.21,
+      "dps": 56.0,
+      "payout_ratio": 67.6,
+      "ex_div_date": "14 Oct 2026",
+      "div_years": 18,
+      "div_growth_pct": 64.2,
+      "div_consistent": true,
+      "div_history": [
+        {
+          "year": "2022",
+          "amount": 18.78
+        },
+        {
+          "year": "2023",
+          "amount": 24.06
+        },
+        {
+          "year": "2024",
+          "amount": 28.68
+        },
+        {
+          "year": "2025",
+          "amount": 34.11
+        },
+        {
+          "year": "2026",
+          "amount": 56.0
+        }
+      ],
+      "recommendation": "BUY_DIVIDEND",
+      "strategy": "Dividend Investing",
+      "reasoning": "Yield 5.2% dengan payout ratio 68% yang sehat. Dividen tumbuh 64.2% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
+      "rating": 5,
+      "warnings": [],
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "ISAT",
-      "price": 1400.0,
+      "price": 1445.0,
       "sector": "Communications",
-      "market_cap": 45151133106176,
-      "yield_pct": 7.93,
+      "market_cap": 46763675222016,
+      "yield_pct": 7.68,
       "dps": 111.0,
       "payout_ratio": 52.3,
       "ex_div_date": "18 May 2026",
@@ -207,58 +248,17 @@
       ],
       "recommendation": "BUY_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 7.9% dengan payout ratio 52% yang sehat. Dividen tumbuh 32.5% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 7.7% dengan payout ratio 52% yang sehat. Dividen tumbuh 32.5% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
-    },
-    {
-      "ticker": "AMRT",
-      "price": 1090.0,
-      "sector": "Retail Trade",
-      "market_cap": 44790100000768,
-      "yield_pct": 5.14,
-      "dps": 56.0,
-      "payout_ratio": 63.4,
-      "ex_div_date": "14 Oct 2026",
-      "div_years": 18,
-      "div_growth_pct": 64.2,
-      "div_consistent": true,
-      "div_history": [
-        {
-          "year": "2022",
-          "amount": 18.78
-        },
-        {
-          "year": "2023",
-          "amount": 24.06
-        },
-        {
-          "year": "2024",
-          "amount": 28.68
-        },
-        {
-          "year": "2025",
-          "amount": 34.11
-        },
-        {
-          "year": "2026",
-          "amount": 56.0
-        }
-      ],
-      "recommendation": "BUY_DIVIDEND",
-      "strategy": "Dividend Investing",
-      "reasoning": "Yield 5.1% dengan payout ratio 63% yang sehat. Dividen tumbuh 64.2% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
-      "rating": 5,
-      "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "CPIN",
-      "price": 2410.0,
+      "price": 2360.0,
       "sector": "Process Industries",
-      "market_cap": 39519181078528,
-      "yield_pct": 7.47,
+      "market_cap": 38699278532608,
+      "yield_pct": 7.63,
       "dps": 180.0,
       "payout_ratio": 39.6,
       "ex_div_date": "03 Jun 2026",
@@ -289,58 +289,17 @@
       ],
       "recommendation": "BUY_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 7.5% dengan payout ratio 40% yang sehat. Dividen tumbuh 66.7% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 7.6% dengan payout ratio 40% yang sehat. Dividen tumbuh 66.7% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
-    },
-    {
-      "ticker": "TAPG",
-      "price": 1680.0,
-      "sector": "Process Industries",
-      "market_cap": 33352266547200,
-      "yield_pct": 13.15,
-      "dps": 221.0,
-      "payout_ratio": 100.0,
-      "ex_div_date": "11 Nov 2026",
-      "div_years": 6,
-      "div_growth_pct": 33.9,
-      "div_consistent": true,
-      "div_history": [
-        {
-          "year": "2022",
-          "amount": 25.0
-        },
-        {
-          "year": "2023",
-          "amount": 38.0
-        },
-        {
-          "year": "2024",
-          "amount": 167.0
-        },
-        {
-          "year": "2025",
-          "amount": 165.0
-        },
-        {
-          "year": "2026",
-          "amount": 221.0
-        }
-      ],
-      "recommendation": "BUY_DIVIDEND",
-      "strategy": "Dividend Investing",
-      "reasoning": "Yield 13.2% dengan payout ratio 100% yang sehat. Dividen tumbuh 33.9% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
-      "rating": 5,
-      "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "EXCL",
-      "price": 1855.0,
+      "price": 1820.0,
       "sector": "Communications",
-      "market_cap": 33760745619456,
-      "yield_pct": 13.19,
+      "market_cap": 33214749999104,
+      "yield_pct": 13.45,
       "dps": 244.7,
       "payout_ratio": 0.0,
       "ex_div_date": "02 Dec 2025",
@@ -371,19 +330,60 @@
       ],
       "recommendation": "BUY_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 13.2% dengan payout ratio 0% yang sehat. Dividen tumbuh 403.5% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 13.4% dengan payout ratio 0% yang sehat. Dividen tumbuh 403.5% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
+    },
+    {
+      "ticker": "TAPG",
+      "price": 1730.0,
+      "sector": "Process Industries",
+      "market_cap": 34146367832064,
+      "yield_pct": 12.77,
+      "dps": 221.0,
+      "payout_ratio": 94.0,
+      "ex_div_date": "11 Nov 2026",
+      "div_years": 6,
+      "div_growth_pct": 33.9,
+      "div_consistent": true,
+      "div_history": [
+        {
+          "year": "2022",
+          "amount": 25.0
+        },
+        {
+          "year": "2023",
+          "amount": 38.0
+        },
+        {
+          "year": "2024",
+          "amount": 167.0
+        },
+        {
+          "year": "2025",
+          "amount": 165.0
+        },
+        {
+          "year": "2026",
+          "amount": 221.0
+        }
+      ],
+      "recommendation": "BUY_DIVIDEND",
+      "strategy": "Dividend Investing",
+      "reasoning": "Yield 12.8% dengan payout ratio 94% yang sehat. Dividen tumbuh 33.9% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
+      "rating": 5,
+      "warnings": [],
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "SRTG",
-      "price": 1725.0,
+      "price": 1740.0,
       "sector": "Finance",
-      "market_cap": 23393573273600,
-      "yield_pct": 5.99,
+      "market_cap": 23529187704832,
+      "yield_pct": 5.94,
       "dps": 103.3,
-      "payout_ratio": 10.6,
+      "payout_ratio": 10.5,
       "ex_div_date": "29 May 2026",
       "div_years": 11,
       "div_growth_pct": 600.3,
@@ -412,19 +412,19 @@
       ],
       "recommendation": "BUY_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 6.0% dengan payout ratio 11% yang sehat. Dividen tumbuh 600.3% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 5.9% dengan payout ratio 10% yang sehat. Dividen tumbuh 600.3% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "INTP",
-      "price": 6400.0,
+      "price": 6300.0,
       "sector": "Non-Energy Minerals",
-      "market_cap": 21014773760000,
-      "yield_pct": 7.31,
+      "market_cap": 20686418477056,
+      "yield_pct": 7.43,
       "dps": 468.0,
-      "payout_ratio": 61.2,
+      "payout_ratio": 63.2,
       "ex_div_date": "04 Jun 2026",
       "div_years": 21,
       "div_growth_pct": 80.7,
@@ -453,19 +453,19 @@
       ],
       "recommendation": "BUY_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 7.3% dengan payout ratio 61% yang sehat. Dividen tumbuh 80.7% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 7.4% dengan payout ratio 63% yang sehat. Dividen tumbuh 80.7% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "AVIA",
-      "price": 340.0,
+      "price": 334.0,
       "sector": "Process Industries",
-      "market_cap": 20095208259584,
-      "yield_pct": 7.06,
+      "market_cap": 19747903111168,
+      "yield_pct": 7.19,
       "dps": 24.0,
-      "payout_ratio": 73.4,
+      "payout_ratio": 73.9,
       "ex_div_date": "11 Nov 2026",
       "div_years": 5,
       "div_growth_pct": 9.1,
@@ -494,17 +494,17 @@
       ],
       "recommendation": "BUY_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 7.1% dengan payout ratio 73% yang sehat. Dividen tumbuh 9.1% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 7.2% dengan payout ratio 74% yang sehat. Dividen tumbuh 9.1% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "ULTJ",
-      "price": 1995.0,
+      "price": 2000.0,
       "sector": "Consumer Non-Durables",
-      "market_cap": 20744358592512,
-      "yield_pct": 11.53,
+      "market_cap": 20796351184896,
+      "yield_pct": 11.5,
       "dps": 230.0,
       "payout_ratio": 131.0,
       "ex_div_date": "17 Nov 2026",
@@ -538,7 +538,7 @@
       "reasoning": "Yield 11.5% dengan payout ratio 131% yang sehat. Dividen tumbuh 411.1% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "AALI",
@@ -579,16 +579,16 @@
       "reasoning": "Yield 6.1% dengan payout ratio 47% yang sehat. Dividen tumbuh 85.0% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "JPFA",
-      "price": 1485.0,
+      "price": 1475.0,
       "sector": "Process Industries",
-      "market_cap": 17267089735680,
-      "yield_pct": 15.49,
+      "market_cap": 17323208474624,
+      "yield_pct": 15.59,
       "dps": 230.0,
-      "payout_ratio": 54.4,
+      "payout_ratio": 54.8,
       "ex_div_date": "06 Nov 2026",
       "div_years": 16,
       "div_growth_pct": 228.6,
@@ -617,19 +617,19 @@
       ],
       "recommendation": "BUY_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 15.5% dengan payout ratio 54% yang sehat. Dividen tumbuh 228.6% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 15.6% dengan payout ratio 55% yang sehat. Dividen tumbuh 228.6% YoY — momentum bagus. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "ASII",
       "price": 5750.0,
       "sector": "Technology Services",
-      "market_cap": 228203692032000,
+      "market_cap": 229195879809024,
       "yield_pct": 6.78,
       "dps": 390.0,
-      "payout_ratio": 52.3,
+      "payout_ratio": 50.9,
       "ex_div_date": "13 Oct 2026",
       "div_years": 24,
       "div_growth_pct": -3.9,
@@ -658,17 +658,17 @@
       ],
       "recommendation": "HOLD_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 6.8% dengan payout ratio 52% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 6.8% dengan payout ratio 51% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:21 WIB"
     },
     {
       "ticker": "TLKM",
-      "price": 2080.0,
+      "price": 2100.0,
       "sector": "Communications",
-      "market_cap": 204813098811392,
-      "yield_pct": 10.73,
+      "market_cap": 207767147118592,
+      "yield_pct": 10.63,
       "dps": 223.17,
       "payout_ratio": 136.8,
       "ex_div_date": "18 Jun 2026",
@@ -699,19 +699,19 @@
       ],
       "recommendation": "HOLD_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 10.7% dengan payout ratio 137% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 10.6% dengan payout ratio 137% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:21 WIB"
     },
     {
       "ticker": "BBNI",
-      "price": 3670.0,
+      "price": 3650.0,
       "sector": "Finance",
-      "market_cap": 136829017784320,
-      "yield_pct": 9.52,
+      "market_cap": 136456186101760,
+      "yield_pct": 9.57,
       "dps": 349.41,
-      "payout_ratio": 62.0,
+      "payout_ratio": 61.6,
       "ex_div_date": "25 Mar 2026",
       "div_years": 23,
       "div_growth_pct": -6.6,
@@ -740,10 +740,10 @@
       ],
       "recommendation": "HOLD_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 9.5% dengan payout ratio 62% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 9.6% dengan payout ratio 62% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:21 WIB"
     },
     {
       "ticker": "HMSP",
@@ -784,14 +784,14 @@
       "reasoning": "Yield 8.7% dengan payout ratio 76% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "BNGA",
-      "price": 1585.0,
+      "price": 1640.0,
       "sector": "Finance",
-      "market_cap": 39849864200192,
-      "yield_pct": 10.21,
+      "market_cap": 41232667508736,
+      "yield_pct": 9.86,
       "dps": 161.77,
       "payout_ratio": 66.7,
       "ex_div_date": "28 Apr 2026",
@@ -822,19 +822,19 @@
       ],
       "recommendation": "HOLD_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 10.2% dengan payout ratio 67% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 9.9% dengan payout ratio 67% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "AKRA",
-      "price": 1285.0,
+      "price": 1255.0,
       "sector": "Distribution Services",
-      "market_cap": 25794413854720,
-      "yield_pct": 7.78,
+      "market_cap": 25091842768896,
+      "yield_pct": 7.97,
       "dps": 100.0,
-      "payout_ratio": 65.7,
+      "payout_ratio": 65.0,
       "ex_div_date": "03 Aug 2026",
       "div_years": 21,
       "div_growth_pct": 0.0,
@@ -863,17 +863,17 @@
       ],
       "recommendation": "HOLD_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 7.8% dengan payout ratio 66% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 8.0% dengan payout ratio 65% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "MTEL",
-      "price": 254.0,
+      "price": 264.0,
       "sector": "Communications",
-      "market_cap": 20396975849472,
-      "yield_pct": 10.1,
+      "market_cap": 21200006807552,
+      "yield_pct": 9.71,
       "dps": 25.65,
       "payout_ratio": 98.6,
       "ex_div_date": "07 Jul 2026",
@@ -904,17 +904,17 @@
       ],
       "recommendation": "HOLD_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 10.1% dengan payout ratio 99% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 9.7% dengan payout ratio 99% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "PNBN",
-      "price": 795.0,
+      "price": 790.0,
       "sector": "Finance",
-      "market_cap": 19137139048448,
-      "yield_pct": 5.28,
+      "market_cap": 19016779300864,
+      "yield_pct": 5.32,
       "dps": 42.0,
       "payout_ratio": 36.2,
       "ex_div_date": "26 Jun 2026",
@@ -948,14 +948,14 @@
       "reasoning": "Yield 5.3% dengan payout ratio 36% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "JSMR",
-      "price": 2500.0,
+      "price": 2580.0,
       "sector": "Transportation",
-      "market_cap": 18144678641664,
-      "yield_pct": 6.25,
+      "market_cap": 18725308727296,
+      "yield_pct": 6.06,
       "dps": 156.23,
       "payout_ratio": 31.6,
       "ex_div_date": "03 Jun 2026",
@@ -986,17 +986,17 @@
       ],
       "recommendation": "HOLD_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 6.2% dengan payout ratio 32% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 6.1% dengan payout ratio 32% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "UNVR",
-      "price": 1690.0,
+      "price": 1665.0,
       "sector": "Consumer Non-Durables",
-      "market_cap": 64188282044416,
-      "yield_pct": 6.75,
+      "market_cap": 63048849031168,
+      "yield_pct": 6.85,
       "dps": 114.0,
       "payout_ratio": 123.0,
       "ex_div_date": "15 Jun 2026",
@@ -1030,16 +1030,16 @@
       "reasoning": "Yield 6.8% dengan payout ratio 123% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
       "rating": 4,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "PGEO",
-      "price": 860.0,
+      "price": 890.0,
       "sector": "Utilities",
-      "market_cap": 36080657104896,
-      "yield_pct": 5.75,
+      "market_cap": 37129514123264,
+      "yield_pct": 5.56,
       "dps": 49.44,
-      "payout_ratio": 75.4,
+      "payout_ratio": 76.3,
       "ex_div_date": "30 Apr 2026",
       "div_years": 4,
       "div_growth_pct": -6.9,
@@ -1064,10 +1064,10 @@
       ],
       "recommendation": "HOLD_DIVIDEND",
       "strategy": "Dividend Investing",
-      "reasoning": "Yield 5.8% dengan payout ratio 75% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
+      "reasoning": "Yield 5.6% dengan payout ratio 76% yang sehat. Dividen stabil. Cocok untuk investor dividen jangka panjang.",
       "rating": 4,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "BYAN",
@@ -1076,7 +1076,7 @@
       "market_cap": 322500001005568,
       "yield_pct": 2.76,
       "dps": 267.29,
-      "payout_ratio": 73.6,
+      "payout_ratio": 72.8,
       "ex_div_date": "22 Jun 2026",
       "div_years": 11,
       "div_growth_pct": 37.2,
@@ -1108,14 +1108,14 @@
       "reasoning": "Yield 2.8% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:21 WIB"
     },
     {
       "ticker": "ICBP",
-      "price": 7150.0,
+      "price": 7225.0,
       "sector": "Consumer Non-Durables",
-      "market_cap": 83382646079488,
-      "yield_pct": 3.71,
+      "market_cap": 84257284292608,
+      "yield_pct": 3.67,
       "dps": 265.0,
       "payout_ratio": 37.1,
       "ex_div_date": "07 Jul 2026",
@@ -1149,14 +1149,14 @@
       "reasoning": "Yield 3.7% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "BRPT",
-      "price": 770.0,
+      "price": 725.0,
       "sector": "Non-Energy Minerals",
-      "market_cap": 72156113272832,
-      "yield_pct": 0.21,
+      "market_cap": 67939197779968,
+      "yield_pct": 0.22,
       "dps": 1.63,
       "payout_ratio": 6.5,
       "ex_div_date": "06 Jul 2026",
@@ -1190,16 +1190,49 @@
       "reasoning": "Yield 0.2% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
+    },
+    {
+      "ticker": "PANI",
+      "price": 3390.0,
+      "sector": "Consumer Non-Durables",
+      "market_cap": 61662413455360,
+      "yield_pct": 0.15,
+      "dps": 5.0,
+      "payout_ratio": 3.9,
+      "ex_div_date": "15 Jun 2026",
+      "div_years": 3,
+      "div_growth_pct": 25.6,
+      "div_consistent": true,
+      "div_history": [
+        {
+          "year": "2024",
+          "amount": 1.99
+        },
+        {
+          "year": "2025",
+          "amount": 3.98
+        },
+        {
+          "year": "2026",
+          "amount": 5.0
+        }
+      ],
+      "recommendation": "WATCH",
+      "strategy": "Yield Rendah",
+      "reasoning": "Yield 0.1% belum mencapai target 5%. Pantau saat harga turun.",
+      "rating": 5,
+      "warnings": [],
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "INDF",
-      "price": 7200.0,
+      "price": 7400.0,
       "sector": "Consumer Non-Durables",
-      "market_cap": 63219070664704,
-      "yield_pct": 4.03,
+      "market_cap": 64755645546496,
+      "yield_pct": 3.92,
       "dps": 290.0,
-      "payout_ratio": 23.8,
+      "payout_ratio": 23.9,
       "ex_div_date": "07 Jul 2026",
       "div_years": 26,
       "div_growth_pct": 3.6,
@@ -1228,52 +1261,19 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 4.0% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 3.9% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
-    },
-    {
-      "ticker": "PANI",
-      "price": 3500.0,
-      "sector": "Consumer Non-Durables",
-      "market_cap": 63663260041216,
-      "yield_pct": 0.14,
-      "dps": 5.0,
-      "payout_ratio": 3.9,
-      "ex_div_date": "15 Jun 2026",
-      "div_years": 3,
-      "div_growth_pct": 25.6,
-      "div_consistent": true,
-      "div_history": [
-        {
-          "year": "2024",
-          "amount": 1.99
-        },
-        {
-          "year": "2025",
-          "amount": 3.98
-        },
-        {
-          "year": "2026",
-          "amount": 5.0
-        }
-      ],
-      "recommendation": "WATCH",
-      "strategy": "Yield Rendah",
-      "reasoning": "Yield 0.1% belum mencapai target 5%. Pantau saat harga turun.",
-      "rating": 5,
-      "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "BRIS",
-      "price": 1215.0,
+      "price": 1180.0,
       "sector": "Finance",
-      "market_cap": 56047049900032,
-      "yield_pct": 2.7,
+      "market_cap": 54663172849664,
+      "yield_pct": 2.78,
       "dps": 32.81,
-      "payout_ratio": 18.7,
+      "payout_ratio": 18.6,
       "ex_div_date": "18 May 2026",
       "div_years": 6,
       "div_growth_pct": 44.0,
@@ -1302,19 +1302,60 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 2.7% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 2.8% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
+    },
+    {
+      "ticker": "BNLI",
+      "price": 1725.0,
+      "sector": "Finance",
+      "market_cap": 62412761858048,
+      "yield_pct": 2.03,
+      "dps": 35.0,
+      "payout_ratio": 38.9,
+      "ex_div_date": "16 Apr 2026",
+      "div_years": 7,
+      "div_growth_pct": 16.7,
+      "div_consistent": true,
+      "div_history": [
+        {
+          "year": "2022",
+          "amount": 8.5
+        },
+        {
+          "year": "2023",
+          "amount": 15.0
+        },
+        {
+          "year": "2024",
+          "amount": 25.0
+        },
+        {
+          "year": "2025",
+          "amount": 30.0
+        },
+        {
+          "year": "2026",
+          "amount": 35.0
+        }
+      ],
+      "recommendation": "WATCH",
+      "strategy": "Yield Rendah",
+      "reasoning": "Yield 2.0% belum mencapai target 5%. Pantau saat harga turun.",
+      "rating": 5,
+      "warnings": [],
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "BDMN",
-      "price": 4700.0,
+      "price": 4920.0,
       "sector": "Finance",
-      "market_cap": 45935698640896,
-      "yield_pct": 3.03,
+      "market_cap": 48085879226368,
+      "yield_pct": 2.89,
       "dps": 142.19,
-      "payout_ratio": 30.3,
+      "payout_ratio": 29.7,
       "ex_div_date": "10 Apr 2026",
       "div_years": 24,
       "div_growth_pct": 24.9,
@@ -1343,58 +1384,17 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 3.0% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 2.9% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
-    },
-    {
-      "ticker": "IMPC",
-      "price": 685.0,
-      "sector": "Producer Manufacturing",
-      "market_cap": 37459417104384,
-      "yield_pct": 0.73,
-      "dps": 5.0,
-      "payout_ratio": 34.5,
-      "ex_div_date": "22 Oct 2026",
-      "div_years": 10,
-      "div_growth_pct": 11.1,
-      "div_consistent": true,
-      "div_history": [
-        {
-          "year": "2021",
-          "amount": 0.55
-        },
-        {
-          "year": "2022",
-          "amount": 2.0
-        },
-        {
-          "year": "2023",
-          "amount": 33.0
-        },
-        {
-          "year": "2024",
-          "amount": 4.5
-        },
-        {
-          "year": "2026",
-          "amount": 5.0
-        }
-      ],
-      "recommendation": "WATCH",
-      "strategy": "Yield Rendah",
-      "reasoning": "Yield 0.7% belum mencapai target 5%. Pantau saat harga turun.",
-      "rating": 5,
-      "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "INCO",
-      "price": 3700.0,
+      "price": 3780.0,
       "sector": "Non-Energy Minerals",
-      "market_cap": 38997199945728,
-      "yield_pct": 2.11,
+      "market_cap": 39840385073152,
+      "yield_pct": 2.06,
       "dps": 77.9,
       "payout_ratio": 26.4,
       "ex_div_date": "11 Jun 2026",
@@ -1428,16 +1428,139 @@
       "reasoning": "Yield 2.1% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
+    },
+    {
+      "ticker": "IMPC",
+      "price": 725.0,
+      "sector": "Producer Manufacturing",
+      "market_cap": 39373399654400,
+      "yield_pct": 0.69,
+      "dps": 5.0,
+      "payout_ratio": 34.5,
+      "ex_div_date": "22 Oct 2026",
+      "div_years": 10,
+      "div_growth_pct": 11.1,
+      "div_consistent": true,
+      "div_history": [
+        {
+          "year": "2021",
+          "amount": 0.55
+        },
+        {
+          "year": "2022",
+          "amount": 2.0
+        },
+        {
+          "year": "2023",
+          "amount": 33.0
+        },
+        {
+          "year": "2024",
+          "amount": 4.5
+        },
+        {
+          "year": "2026",
+          "amount": 5.0
+        }
+      ],
+      "recommendation": "WATCH",
+      "strategy": "Yield Rendah",
+      "reasoning": "Yield 0.7% belum mencapai target 5%. Pantau saat harga turun.",
+      "rating": 5,
+      "warnings": [],
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
+    },
+    {
+      "ticker": "CMRY",
+      "price": 4300.0,
+      "sector": "Distribution Services",
+      "market_cap": 34119138410496,
+      "yield_pct": 4.65,
+      "dps": 200.0,
+      "payout_ratio": 73.8,
+      "ex_div_date": "04 Sep 2026",
+      "div_years": 5,
+      "div_growth_pct": -20.0,
+      "div_consistent": true,
+      "div_history": [
+        {
+          "year": "2022",
+          "amount": 63.01
+        },
+        {
+          "year": "2023",
+          "amount": 70.0
+        },
+        {
+          "year": "2024",
+          "amount": 90.0
+        },
+        {
+          "year": "2025",
+          "amount": 250.0
+        },
+        {
+          "year": "2026",
+          "amount": 200.0
+        }
+      ],
+      "recommendation": "WATCH",
+      "strategy": "Yield Rendah",
+      "reasoning": "Yield 4.7% belum mencapai target 5%. Pantau saat harga turun.",
+      "rating": 5,
+      "warnings": [],
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
+    },
+    {
+      "ticker": "MYOR",
+      "price": 1510.0,
+      "sector": "Consumer Non-Durables",
+      "market_cap": 33260293849088,
+      "yield_pct": 3.97,
+      "dps": 60.0,
+      "payout_ratio": 38.3,
+      "ex_div_date": "15 Jun 2026",
+      "div_years": 25,
+      "div_growth_pct": 9.1,
+      "div_consistent": true,
+      "div_history": [
+        {
+          "year": "2022",
+          "amount": 21.0
+        },
+        {
+          "year": "2023",
+          "amount": 35.0
+        },
+        {
+          "year": "2024",
+          "amount": 55.0
+        },
+        {
+          "year": "2025",
+          "amount": 55.0
+        },
+        {
+          "year": "2026",
+          "amount": 60.0
+        }
+      ],
+      "recommendation": "WATCH",
+      "strategy": "Yield Rendah",
+      "reasoning": "Yield 4.0% belum mencapai target 5%. Pantau saat harga turun.",
+      "rating": 5,
+      "warnings": [],
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "INKP",
-      "price": 6150.0,
+      "price": 6300.0,
       "sector": "Process Industries",
-      "market_cap": 33646547304448,
-      "yield_pct": 1.22,
+      "market_cap": 34467194339328,
+      "yield_pct": 1.19,
       "dps": 75.0,
-      "payout_ratio": 4.1,
+      "payout_ratio": 4.0,
       "ex_div_date": "02 Jul 2026",
       "div_years": 13,
       "div_growth_pct": 50.0,
@@ -1469,98 +1592,16 @@
       "reasoning": "Yield 1.2% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
-    },
-    {
-      "ticker": "MYOR",
-      "price": 1545.0,
-      "sector": "Consumer Non-Durables",
-      "market_cap": 34031227895808,
-      "yield_pct": 3.88,
-      "dps": 60.0,
-      "payout_ratio": 38.9,
-      "ex_div_date": "15 Jun 2026",
-      "div_years": 25,
-      "div_growth_pct": 9.1,
-      "div_consistent": true,
-      "div_history": [
-        {
-          "year": "2022",
-          "amount": 21.0
-        },
-        {
-          "year": "2023",
-          "amount": 35.0
-        },
-        {
-          "year": "2024",
-          "amount": 55.0
-        },
-        {
-          "year": "2025",
-          "amount": 55.0
-        },
-        {
-          "year": "2026",
-          "amount": 60.0
-        }
-      ],
-      "recommendation": "WATCH",
-      "strategy": "Yield Rendah",
-      "reasoning": "Yield 3.9% belum mencapai target 5%. Pantau saat harga turun.",
-      "rating": 5,
-      "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
-    },
-    {
-      "ticker": "CMRY",
-      "price": 4400.0,
-      "sector": "Distribution Services",
-      "market_cap": 34912606355456,
-      "yield_pct": 4.55,
-      "dps": 200.0,
-      "payout_ratio": 73.8,
-      "ex_div_date": "04 Sep 2026",
-      "div_years": 5,
-      "div_growth_pct": -20.0,
-      "div_consistent": true,
-      "div_history": [
-        {
-          "year": "2022",
-          "amount": 63.01
-        },
-        {
-          "year": "2023",
-          "amount": 70.0
-        },
-        {
-          "year": "2024",
-          "amount": 90.0
-        },
-        {
-          "year": "2025",
-          "amount": 250.0
-        },
-        {
-          "year": "2026",
-          "amount": 200.0
-        }
-      ],
-      "recommendation": "WATCH",
-      "strategy": "Yield Rendah",
-      "reasoning": "Yield 4.5% belum mencapai target 5%. Pantau saat harga turun.",
-      "rating": 5,
-      "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "GGRM",
-      "price": 17100.0,
+      "price": 16525.0,
       "sector": "Consumer Non-Durables",
-      "market_cap": 32901905252352,
-      "yield_pct": 4.68,
+      "market_cap": 31747452436480,
+      "yield_pct": 4.84,
       "dps": 800.0,
-      "payout_ratio": 31.0,
+      "payout_ratio": 31.8,
       "ex_div_date": "02 Jul 2026",
       "div_years": 23,
       "div_growth_pct": 60.0,
@@ -1589,17 +1630,17 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 4.7% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 4.8% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "TBIG",
-      "price": 1320.0,
+      "price": 1375.0,
       "sector": "Finance",
-      "market_cap": 29766809812992,
-      "yield_pct": 3.56,
+      "market_cap": 31007094865920,
+      "yield_pct": 3.42,
       "dps": 47.0,
       "payout_ratio": 73.2,
       "ex_div_date": "19 Jun 2026",
@@ -1630,22 +1671,22 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 3.6% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 3.4% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "PTRO",
-      "price": 2570.0,
+      "price": 2470.0,
       "sector": "Industrial Services",
-      "market_cap": 25921148944384,
-      "yield_pct": 0.7,
-      "dps": 18.12,
-      "payout_ratio": 34.6,
+      "market_cap": 24912542564352,
+      "yield_pct": 0.74,
+      "dps": 18.23,
+      "payout_ratio": 31.0,
       "ex_div_date": "30 Apr 2025",
       "div_years": 18,
-      "div_growth_pct": 265.7,
+      "div_growth_pct": 268.0,
       "div_consistent": true,
       "div_history": [
         {
@@ -1666,7 +1707,7 @@
         },
         {
           "year": "2025",
-          "amount": 18.12
+          "amount": 18.23
         }
       ],
       "recommendation": "WATCH",
@@ -1674,16 +1715,16 @@
       "reasoning": "Yield 0.7% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "TINS",
-      "price": 3100.0,
+      "price": 3150.0,
       "sector": "Non-Energy Minerals",
-      "market_cap": 23088035004416,
-      "yield_pct": 2.84,
+      "market_cap": 23460422090752,
+      "yield_pct": 2.8,
       "dps": 88.19,
-      "payout_ratio": 13.2,
+      "payout_ratio": 13.1,
       "ex_div_date": "24 Jun 2026",
       "div_years": 23,
       "div_growth_pct": 38.4,
@@ -1715,16 +1756,16 @@
       "reasoning": "Yield 2.8% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "SILO",
-      "price": 1670.0,
+      "price": 1645.0,
       "sector": "Health Services",
-      "market_cap": 21691933655040,
-      "yield_pct": 1.2,
+      "market_cap": 21367204347904,
+      "yield_pct": 1.22,
       "dps": 20.0,
-      "payout_ratio": 19.8,
+      "payout_ratio": 20.5,
       "ex_div_date": "10 Jun 2024",
       "div_years": 5,
       "div_growth_pct": 1.7,
@@ -1756,16 +1797,16 @@
       "reasoning": "Yield 1.2% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "MIKA",
-      "price": 1515.0,
+      "price": 1490.0,
       "sector": "Health Services",
-      "market_cap": 21041409687552,
-      "yield_pct": 2.84,
+      "market_cap": 20555304534016,
+      "yield_pct": 2.89,
       "dps": 43.0,
-      "payout_ratio": 41.7,
+      "payout_ratio": 42.1,
       "ex_div_date": "19 Jun 2026",
       "div_years": 11,
       "div_growth_pct": 0.0,
@@ -1794,16 +1835,16 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 2.8% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 2.9% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "JARR",
-      "price": 2240.0,
+      "price": 2210.0,
       "sector": "Process Industries",
-      "market_cap": 20676689788928,
+      "market_cap": 20399769255936,
       "yield_pct": 0.29,
       "dps": 6.5,
       "payout_ratio": 15.2,
@@ -1826,16 +1867,16 @@
       "reasoning": "Yield 0.3% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "TKIM",
-      "price": 5550.0,
+      "price": 5600.0,
       "sector": "Process Industries",
-      "market_cap": 17278391287808,
+      "market_cap": 17356221841408,
       "yield_pct": 0.54,
       "dps": 30.0,
-      "payout_ratio": 1.4,
+      "payout_ratio": 1.3,
       "ex_div_date": "02 Jul 2026",
       "div_years": 18,
       "div_growth_pct": 20.0,
@@ -1867,14 +1908,14 @@
       "reasoning": "Yield 0.5% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "MAPI",
-      "price": 1030.0,
+      "price": 1050.0,
       "sector": "Retail Trade",
-      "market_cap": 17098000564224,
-      "yield_pct": 0.97,
+      "market_cap": 17430000697344,
+      "yield_pct": 0.95,
       "dps": 10.0,
       "payout_ratio": 6.5,
       "ex_div_date": "03 Jul 2026",
@@ -1905,19 +1946,19 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 1.0% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 0.9% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 5,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "AADI",
-      "price": 10550.0,
+      "price": 10700.0,
       "sector": "Energy Minerals",
-      "market_cap": 82151710130176,
-      "yield_pct": 4.39,
+      "market_cap": 83514414333952,
+      "yield_pct": 4.33,
       "dps": 463.32,
-      "payout_ratio": 24.5,
+      "payout_ratio": 23.8,
       "ex_div_date": "05 Jun 2026",
       "div_years": 2,
       "div_growth_pct": -13.9,
@@ -1934,17 +1975,17 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 4.4% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 4.3% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 4,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "ADRO",
-      "price": 2470.0,
+      "price": 2600.0,
       "sector": "Energy Minerals",
-      "market_cap": 71137216167936,
-      "yield_pct": 4.79,
+      "market_cap": 74593280720896,
+      "yield_pct": 4.55,
       "dps": 118.26,
       "payout_ratio": 29.8,
       "ex_div_date": "28 Apr 2026",
@@ -1975,19 +2016,19 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 4.8% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 4.5% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 4,
       "warnings": [
         "Dividen turun 62% dibanding tahun lalu"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "ADMR",
-      "price": 1155.0,
+      "price": 1190.0,
       "sector": "Energy Minerals",
-      "market_cap": 47219092750336,
-      "yield_pct": 4.38,
+      "market_cap": 48649975365632,
+      "yield_pct": 4.25,
       "dps": 50.62,
       "payout_ratio": 31.2,
       "ex_div_date": "28 Apr 2026",
@@ -2006,17 +2047,17 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 4.4% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 4.2% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 4,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "KLBF",
-      "price": 820.0,
+      "price": 795.0,
       "sector": "Health Technology",
-      "market_cap": 37058521333760,
-      "yield_pct": 2.44,
+      "market_cap": 35928689082368,
+      "yield_pct": 2.52,
       "dps": 20.0,
       "payout_ratio": 24.1,
       "ex_div_date": "04 Jun 2026",
@@ -2047,19 +2088,19 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 2.4% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 2.5% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 4,
       "warnings": [
         "Dividen turun 44% dibanding tahun lalu"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "PTBA",
-      "price": 3060.0,
+      "price": 3160.0,
       "sector": "Energy Minerals",
-      "market_cap": 35233931984896,
-      "yield_pct": 3.74,
+      "market_cap": 36270227062784,
+      "yield_pct": 3.62,
       "dps": 114.51,
       "payout_ratio": 22.2,
       "ex_div_date": "23 Jun 2026",
@@ -2090,19 +2131,19 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 3.7% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 3.6% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 4,
       "warnings": [
         "Dividen turun 66% dibanding tahun lalu"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "MEDC",
-      "price": 1220.0,
+      "price": 1275.0,
       "sector": "Energy Minerals",
-      "market_cap": 30166860431360,
-      "yield_pct": 2.64,
+      "market_cap": 31403209129984,
+      "yield_pct": 2.53,
       "dps": 32.25,
       "payout_ratio": 14.0,
       "ex_div_date": "15 Jun 2026",
@@ -2133,19 +2174,19 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 2.6% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 2.5% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 4,
       "warnings": [
         "Dividen turun 40% dibanding tahun lalu"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "ITMG",
-      "price": 25325.0,
+      "price": 24900.0,
       "sector": "Energy Minerals",
-      "market_cap": 27073982758912,
-      "yield_pct": 3.92,
+      "market_cap": 26592904478720,
+      "yield_pct": 3.98,
       "dps": 992.0,
       "payout_ratio": 28.8,
       "ex_div_date": "28 Apr 2026",
@@ -2176,19 +2217,19 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 3.9% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 4.0% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 4,
       "warnings": [
         "Dividen turun 67% dibanding tahun lalu"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "NISP",
-      "price": 1195.0,
+      "price": 1205.0,
       "sector": "Finance",
-      "market_cap": 27419629060096,
-      "yield_pct": 3.77,
+      "market_cap": 27649082654720,
+      "yield_pct": 3.73,
       "dps": 45.0,
       "payout_ratio": 19.6,
       "ex_div_date": "20 Apr 2026",
@@ -2219,19 +2260,19 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 3.8% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 3.7% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 4,
       "warnings": [
         "Dividen turun 58% dibanding tahun lalu"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "TOWR",
-      "price": 384.0,
+      "price": 378.0,
       "sector": "Finance",
-      "market_cap": 22430588338176,
-      "yield_pct": 1.79,
+      "market_cap": 22080110198784,
+      "yield_pct": 1.82,
       "dps": 6.89,
       "payout_ratio": 10.1,
       "ex_div_date": "03 Jun 2026",
@@ -2267,16 +2308,16 @@
       "warnings": [
         "Dividen turun 70% dibanding tahun lalu"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "ARCI",
-      "price": 870.0,
+      "price": 850.0,
       "sector": "Non-Energy Minerals",
-      "market_cap": 21954448850944,
-      "yield_pct": 2.38,
+      "market_cap": 21449750347776,
+      "yield_pct": 2.43,
       "dps": 20.69,
-      "payout_ratio": 21.4,
+      "payout_ratio": 20.9,
       "ex_div_date": "20 May 2026",
       "div_years": 2,
       "div_growth_pct": 4.4,
@@ -2296,14 +2337,14 @@
       "reasoning": "Yield 2.4% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 4,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "MAPA",
-      "price": 670.0,
+      "price": 620.0,
       "sector": "Retail Trade",
-      "market_cap": 19097681133568,
-      "yield_pct": 0.6,
+      "market_cap": 17815000055808,
+      "yield_pct": 0.65,
       "dps": 4.0,
       "payout_ratio": 5.7,
       "ex_div_date": "03 Jul 2026",
@@ -2330,19 +2371,19 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 0.6% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 0.7% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 4,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "BREN",
-      "price": 2570.0,
+      "price": 2810.0,
       "sector": "Utilities",
-      "market_cap": 343813373558784,
-      "yield_pct": 0.16,
+      "market_cap": 374582653485056,
+      "yield_pct": 0.15,
       "dps": 4.09,
-      "payout_ratio": 17.0,
+      "payout_ratio": 18.6,
       "ex_div_date": "03 Jul 2026",
       "div_years": 3,
       "div_growth_pct": -29.6,
@@ -2363,16 +2404,16 @@
       ],
       "recommendation": "WATCH",
       "strategy": "Yield Rendah",
-      "reasoning": "Yield 0.2% belum mencapai target 5%. Pantau saat harga turun.",
+      "reasoning": "Yield 0.1% belum mencapai target 5%. Pantau saat harga turun.",
       "rating": 3,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:21 WIB"
     },
     {
       "ticker": "AMMN",
-      "price": 3550.0,
+      "price": 3560.0,
       "sector": "Non-Energy Minerals",
-      "market_cap": 257064077099008,
+      "market_cap": 258512319938560,
       "yield_pct": 0.0,
       "dps": 0.0,
       "payout_ratio": 0.0,
@@ -2388,14 +2429,14 @@
       "warnings": [
         "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:21 WIB"
     },
     {
       "ticker": "TPIA",
-      "price": 1360.0,
+      "price": 1320.0,
       "sector": "Process Industries",
-      "market_cap": 117591716659200,
-      "yield_pct": 0.45,
+      "market_cap": 113268488142848,
+      "yield_pct": 0.46,
       "dps": 6.07,
       "payout_ratio": 176.0,
       "ex_div_date": "26 May 2026",
@@ -2432,13 +2473,13 @@
         "Payout ratio 176% — terlalu tinggi, dividen mungkin tidak sustainable",
         "Dividen turun 36% dibanding tahun lalu"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:21 WIB"
     },
     {
       "ticker": "DSSA",
-      "price": 595.0,
+      "price": 600.0,
       "sector": "Energy Minerals",
-      "market_cap": 92065610334208,
+      "market_cap": 92839274872832,
       "yield_pct": 0.0,
       "dps": 0.0,
       "payout_ratio": 0.0,
@@ -2454,13 +2495,13 @@
       "warnings": [
         "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "EMAS",
-      "price": 4740.0,
+      "price": 4770.0,
       "sector": "Non-Energy Minerals",
-      "market_cap": 69826676523008,
+      "market_cap": 70268617752576,
       "yield_pct": 0.0,
       "dps": 0.0,
       "payout_ratio": 0.0,
@@ -2476,58 +2517,14 @@
       "warnings": [
         "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
-    },
-    {
-      "ticker": "MORA",
-      "price": 1000.0,
-      "sector": "Communications",
-      "market_cap": 47774192107520,
-      "yield_pct": 0.0,
-      "dps": 0.0,
-      "payout_ratio": 0.0,
-      "ex_div_date": null,
-      "div_years": 0,
-      "div_growth_pct": null,
-      "div_consistent": false,
-      "div_history": [],
-      "recommendation": "WATCH",
-      "strategy": "Yield Rendah",
-      "reasoning": "Yield 0.0% belum mencapai target 5%. Pantau saat harga turun.",
-      "rating": 3,
-      "warnings": [
-        "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
-      ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
-    },
-    {
-      "ticker": "BRMS",
-      "price": 320.0,
-      "sector": "Non-Energy Minerals",
-      "market_cap": 45370893664256,
-      "yield_pct": 0.0,
-      "dps": 0.0,
-      "payout_ratio": 0.0,
-      "ex_div_date": null,
-      "div_years": 0,
-      "div_growth_pct": null,
-      "div_consistent": false,
-      "div_history": [],
-      "recommendation": "WATCH",
-      "strategy": "Yield Rendah",
-      "reasoning": "Yield 0.0% belum mencapai target 5%. Pantau saat harga turun.",
-      "rating": 3,
-      "warnings": [
-        "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
-      ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "MDKA",
-      "price": 2050.0,
+      "price": 2020.0,
       "sector": "Non-Energy Minerals",
-      "market_cap": 50063590031360,
-      "yield_pct": 0.6,
+      "market_cap": 49086740824064,
+      "yield_pct": 0.61,
       "dps": 12.29,
       "payout_ratio": 32.2,
       "ex_div_date": "02 Jul 2026",
@@ -2547,14 +2544,58 @@
       "warnings": [
         "Riwayat dividen hanya 1 tahun — terlalu pendek untuk dianalisis"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
+    },
+    {
+      "ticker": "MORA",
+      "price": 990.0,
+      "sector": "Communications",
+      "market_cap": 47296448299008,
+      "yield_pct": 0.0,
+      "dps": 0.0,
+      "payout_ratio": 0.0,
+      "ex_div_date": null,
+      "div_years": 0,
+      "div_growth_pct": null,
+      "div_consistent": false,
+      "div_history": [],
+      "recommendation": "WATCH",
+      "strategy": "Yield Rendah",
+      "reasoning": "Yield 0.0% belum mencapai target 5%. Pantau saat harga turun.",
+      "rating": 3,
+      "warnings": [
+        "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
+      ],
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
+    },
+    {
+      "ticker": "BRMS",
+      "price": 314.0,
+      "sector": "Non-Energy Minerals",
+      "market_cap": 44520188149760,
+      "yield_pct": 0.0,
+      "dps": 0.0,
+      "payout_ratio": 0.0,
+      "ex_div_date": null,
+      "div_years": 0,
+      "div_growth_pct": null,
+      "div_consistent": false,
+      "div_history": [],
+      "recommendation": "WATCH",
+      "strategy": "Yield Rendah",
+      "reasoning": "Yield 0.0% belum mencapai target 5%. Pantau saat harga turun.",
+      "rating": 3,
+      "warnings": [
+        "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
+      ],
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "CUAN",
-      "price": 392.0,
+      "price": 388.0,
       "sector": "Non-Energy Minerals",
-      "market_cap": 44060484042752,
-      "yield_pct": 0.08,
+      "market_cap": 43610888208384,
+      "yield_pct": 0.09,
       "dps": 0.33,
       "payout_ratio": 2.3,
       "ex_div_date": "30 Apr 2025",
@@ -2574,13 +2615,13 @@
       "warnings": [
         "Riwayat dividen hanya 1 tahun — terlalu pendek untuk dianalisis"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "MBMA",
-      "price": 366.0,
+      "price": 392.0,
       "sector": "Non-Energy Minerals",
-      "market_cap": 39288464998400,
+      "market_cap": 42079451348992,
       "yield_pct": 0.0,
       "dps": 0.0,
       "payout_ratio": 0.0,
@@ -2596,80 +2637,14 @@
       "warnings": [
         "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
-    },
-    {
-      "ticker": "GOTO",
-      "price": 26.0,
-      "sector": "Technology Services",
-      "market_cap": 27730611535872,
-      "yield_pct": 0.0,
-      "dps": 0.0,
-      "payout_ratio": 0.0,
-      "ex_div_date": null,
-      "div_years": 0,
-      "div_growth_pct": null,
-      "div_consistent": false,
-      "div_history": [],
-      "recommendation": "WATCH",
-      "strategy": "Yield Rendah",
-      "reasoning": "Yield 0.0% belum mencapai target 5%. Pantau saat harga turun.",
-      "rating": 3,
-      "warnings": [
-        "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
-      ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
-    },
-    {
-      "ticker": "BELI",
-      "price": 191.0,
-      "sector": "Retail Trade",
-      "market_cap": 26208825769984,
-      "yield_pct": 0.0,
-      "dps": 0.0,
-      "payout_ratio": 0.0,
-      "ex_div_date": null,
-      "div_years": 0,
-      "div_growth_pct": null,
-      "div_consistent": false,
-      "div_history": [],
-      "recommendation": "WATCH",
-      "strategy": "Yield Rendah",
-      "reasoning": "Yield 0.0% belum mencapai target 5%. Pantau saat harga turun.",
-      "rating": 3,
-      "warnings": [
-        "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
-      ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
-    },
-    {
-      "ticker": "BINA",
-      "price": 4230.0,
-      "sector": "Finance",
-      "market_cap": 25748194721792,
-      "yield_pct": 0.0,
-      "dps": 0.0,
-      "payout_ratio": 0.0,
-      "ex_div_date": null,
-      "div_years": 0,
-      "div_growth_pct": null,
-      "div_consistent": false,
-      "div_history": [],
-      "recommendation": "WATCH",
-      "strategy": "Yield Rendah",
-      "reasoning": "Yield 0.0% belum mencapai target 5%. Pantau saat harga turun.",
-      "rating": 3,
-      "warnings": [
-        "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
-      ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "ENRG",
-      "price": 715.0,
+      "price": 695.0,
       "sector": "Energy Minerals",
-      "market_cap": 28490472620032,
-      "yield_pct": 0.27,
+      "market_cap": 27693535985664,
+      "yield_pct": 0.28,
       "dps": 1.97,
       "payout_ratio": 0.0,
       "ex_div_date": "02 Dec 2004",
@@ -2689,13 +2664,13 @@
       "warnings": [
         "Riwayat dividen hanya 1 tahun — terlalu pendek untuk dianalisis"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
-      "ticker": "GIAA",
-      "price": 49.0,
-      "sector": "Transportation",
-      "market_cap": 16733378183168,
+      "ticker": "GOTO",
+      "price": 26.0,
+      "sector": "Technology Services",
+      "market_cap": 28797172711424,
       "yield_pct": 0.0,
       "dps": 0.0,
       "payout_ratio": 0.0,
@@ -2711,14 +2686,58 @@
       "warnings": [
         "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
+    },
+    {
+      "ticker": "BELI",
+      "price": 189.0,
+      "sector": "Retail Trade",
+      "market_cap": 25934388264960,
+      "yield_pct": 0.0,
+      "dps": 0.0,
+      "payout_ratio": 0.0,
+      "ex_div_date": null,
+      "div_years": 0,
+      "div_growth_pct": null,
+      "div_consistent": false,
+      "div_history": [],
+      "recommendation": "WATCH",
+      "strategy": "Yield Rendah",
+      "reasoning": "Yield 0.0% belum mencapai target 5%. Pantau saat harga turun.",
+      "rating": 3,
+      "warnings": [
+        "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
+      ],
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
+    },
+    {
+      "ticker": "GIAA",
+      "price": 47.0,
+      "sector": "Transportation",
+      "market_cap": 16050382962688,
+      "yield_pct": 0.0,
+      "dps": 0.0,
+      "payout_ratio": 0.0,
+      "ex_div_date": null,
+      "div_years": 0,
+      "div_growth_pct": null,
+      "div_consistent": false,
+      "div_history": [],
+      "recommendation": "WATCH",
+      "strategy": "Yield Rendah",
+      "reasoning": "Yield 0.0% belum mencapai target 5%. Pantau saat harga turun.",
+      "rating": 3,
+      "warnings": [
+        "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
+      ],
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "MDIY",
-      "price": 745.0,
+      "price": 750.0,
       "sector": "Retail Trade",
-      "market_cap": 18766842822656,
-      "yield_pct": 2.37,
+      "market_cap": 18892793577472,
+      "yield_pct": 2.35,
       "dps": 17.62,
       "payout_ratio": 22.2,
       "ex_div_date": "23 Jun 2026",
@@ -2738,13 +2757,13 @@
       "warnings": [
         "Riwayat dividen hanya 1 tahun — terlalu pendek untuk dianalisis"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "VKTR",
-      "price": 314.0,
+      "price": 308.0,
       "sector": "Consumer Durables",
-      "market_cap": 18447501099008,
+      "market_cap": 18095001305088,
       "yield_pct": 0.0,
       "dps": 0.0,
       "payout_ratio": 0.0,
@@ -2760,16 +2779,16 @@
       "warnings": [
         "Riwayat dividen hanya 0 tahun — terlalu pendek untuk dianalisis"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "CDIA",
-      "price": 400.0,
+      "price": 392.0,
       "sector": "Utilities",
-      "market_cap": 49899936677888,
-      "yield_pct": 2.08,
+      "market_cap": 48901935595520,
+      "yield_pct": 2.12,
       "dps": 8.33,
-      "payout_ratio": 88.1,
+      "payout_ratio": 86.4,
       "ex_div_date": "01 Oct 2026",
       "div_years": 1,
       "div_growth_pct": null,
@@ -2787,14 +2806,14 @@
       "warnings": [
         "Riwayat dividen hanya 1 tahun — terlalu pendek untuk dianalisis"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "PGAS",
-      "price": 1530.0,
+      "price": 1590.0,
       "sector": "Energy Minerals",
-      "market_cap": 37089508851712,
-      "yield_pct": 8.21,
+      "market_cap": 38665204006912,
+      "yield_pct": 7.9,
       "dps": 125.61,
       "payout_ratio": 65.0,
       "ex_div_date": "05 Jun 2026",
@@ -2830,16 +2849,16 @@
       "warnings": [
         "Dividen turun 31% dibanding tahun lalu"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "BBRI",
-      "price": 3070.0,
+      "price": 3090.0,
       "sector": "Finance",
-      "market_cap": 462569588391936,
-      "yield_pct": 6.81,
+      "market_cap": 464076316606464,
+      "yield_pct": 6.76,
       "dps": 209.0,
-      "payout_ratio": 50.0,
+      "payout_ratio": 48.7,
       "ex_div_date": "21 Apr 2026",
       "div_years": 23,
       "div_growth_pct": -39.5,
@@ -2873,16 +2892,16 @@
       "warnings": [
         "Dividen turun 40% dibanding tahun lalu"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:21 WIB"
     },
     {
       "ticker": "UNTR",
-      "price": 23625.0,
+      "price": 24725.0,
       "sector": "Energy Minerals",
-      "market_cap": 81116136472576,
-      "yield_pct": 6.46,
+      "market_cap": 84807140769792,
+      "yield_pct": 6.17,
       "dps": 1526.0,
-      "payout_ratio": 70.0,
+      "payout_ratio": 66.5,
       "ex_div_date": "06 Nov 2026",
       "div_years": 23,
       "div_growth_pct": -25.6,
@@ -2914,16 +2933,16 @@
       "reasoning": "Dividen turun 26% YoY — tren memburuk. Lebih baik ambil capital gain jika harga masih bagus daripada tunggu dividen yang menyusut.",
       "rating": 4,
       "warnings": [],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     },
     {
       "ticker": "BUMI",
-      "price": 149.0,
+      "price": 146.0,
       "sector": "Non-Energy Minerals",
-      "market_cap": 55328972472320,
-      "yield_pct": 9.6,
+      "market_cap": 54214969524224,
+      "yield_pct": 9.8,
       "dps": 14.31,
-      "payout_ratio": 153.7,
+      "payout_ratio": 258.8,
       "ex_div_date": "20 Jun 2012",
       "div_years": 9,
       "div_growth_pct": -65.7,
@@ -2952,13 +2971,13 @@
       ],
       "recommendation": "AVOID",
       "strategy": "Dividend Trap",
-      "reasoning": "Yield tinggi (9.6%) tapi payout ratio 154% tidak sustainable. Hindari — kemungkinan besar dividen akan dipotong.",
+      "reasoning": "Yield tinggi (9.8%) tapi payout ratio 259% tidak sustainable. Hindari — kemungkinan besar dividen akan dipotong.",
       "rating": 4,
       "warnings": [
-        "Payout ratio 154% — terlalu tinggi, dividen mungkin tidak sustainable",
+        "Payout ratio 259% — terlalu tinggi, dividen mungkin tidak sustainable",
         "Dividen turun 66% dibanding tahun lalu"
       ],
-      "analyzed_at": "01 Dec 2026 05:59 WIB"
+      "analyzed_at": "02 Dec 2026 14:22 WIB"
     }
   ]
 }
